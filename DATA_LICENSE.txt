@@ -1,0 +1,39 @@
+AUTHOR-CREATED DERIVED DATA
+
+Where legally permitted, the author-created derived data deposited in this
+repository are made available under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0):
+
+https://creativecommons.org/licenses/by/4.0/
+
+This applies only to material created by the authors for this study, including
+the derived STVI raster, network travel-time surface and candidate ranking
+table. It does not relicense third-party input data.
+
+THIRD-PARTY DATA
+
+Third-party data retain their respective licences and terms of use. Users
+must consult the original providers' terms and provide the required
+attribution before reusing those inputs. In particular:
+
+- OpenStreetMap data: © OpenStreetMap contributors, Open Database License
+  (ODbL): https://www.openstreetmap.org/copyright. The 1.23 GB OSMnx walking
+  graph (`network_walk.graphml`) is distributed separately via Figshare:
+  https://figshare.com/s/bbcb789937ae8e59beed. The share link is for review;
+  a public DOI is expected upon manuscript acceptance. The GraphML file
+  remains subject to ODbL and OpenStreetMap attribution requirements.
+- Landsat 8 Collection 2 Level-2: USGS Landsat data are in the public domain
+  in the United States. Attribution: U.S. Geological Survey (USGS).
+- WorldPop 2020 constrained: governed by the applicable WorldPop licence and
+  terms displayed by the provider. Attribution: WorldPop.
+- ESA WorldCover v200: governed by the ESA WorldCover licence and terms.
+  Attribution: © ESA WorldCover project. Provider:
+  https://worldcover2021.esa.int
+- JRC Global Surface Water v1.4: governed by the applicable JRC/Copernicus
+  terms. Attribution: European Commission, Joint Research Centre.
+- Google Earth Engine: use of Landsat and derived products is subject to
+  Google Earth Engine terms; the derived products retain their source licences.
+
+If a derived file includes or depends on third-party material in a way that
+prevents applying CC BY 4.0, identify that file here and state its applicable
+terms instead.
